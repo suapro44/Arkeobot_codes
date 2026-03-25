@@ -1,0 +1,15 @@
+﻿Analyzing arkeobot_ui...                                        
+
+   info - Parameter 'key' could be a super parameter - lib\main.dart:9:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\screens\dashboard_screen.dart:10:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard_screen.dart:76:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard_screen.dart:78:60 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\widgets\camera_stream_widget.dart:6:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\camera_stream_widget.dart:16:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\camera_stream_widget.dart:59:37 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\widgets\map_widget.dart:8:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\map_widget.dart:60:33 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\widgets\sensor_chart_widget.dart:12:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\sensor_chart_widget.dart:31:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\sensor_chart_widget.dart:116:36 - deprecated_member_use
+

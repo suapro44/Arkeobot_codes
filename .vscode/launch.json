@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "arkeobot_ui",
+            "cwd": "arkeobot_ui",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "arkeobot_ui (profile mode)",
+            "cwd": "arkeobot_ui",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "arkeobot_ui (release mode)",
+            "cwd": "arkeobot_ui",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
